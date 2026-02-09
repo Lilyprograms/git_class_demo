@@ -27,3 +27,14 @@ body {
   font-weight: 600;
   font-size: 14px;
 }
+.grid_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 80%;
+  margin: 20px auto;
+}
+.grid_content {
+  padding: 20px;
+  border: 1px solid #dedede;
+}
